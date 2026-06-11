@@ -1,16 +1,58 @@
-## Hi there 👋
+# 👋 Hi, I'm Somaskandhan
 
-<!--
-**SK-279/SK-279** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | Full-Stack Learner
 
-Here are some ideas to get you started:
+💡 Passionate about building modern web applications and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎨 Strong in Frontend Development
+- ⚙️ Comfortable with Backend Development
+- 🗄️ Good understanding of Databases
+- 🔐 Exploring Cybersecurity
+- 📚 Continuous learner and problem solver
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Frontend
+React • Next.js • JavaScript • TypeScript • HTML5 • CSS3 • Tailwind CSS • Bootstrap
+
+### Backend
+Node.js • Express.js • REST APIs • JWT Authentication
+
+### Databases
+MongoDB • MySQL • PostgreSQL
+
+### Design & Development
+Figma • Git • GitHub • VS Code • Postman
+
+### Currently Learning
+Cybersecurity • Docker • Linux • Cloud Technologies
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SK-279&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SK-279&layout=compact)
+
+---
+
+## 🎯 Focus Areas
+
+⚛️ Frontend Engineering
+
+🌐 Full-Stack Development
+
+🗄️ Database Design
+
+🔐 Cybersecurity Fundamentals
+
+---
+
+> "Turning ideas into applications, one commit at a time."
