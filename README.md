@@ -19,19 +19,29 @@
 ## 🛠️ Technologies & Tools
 
 ### Frontend
-React • Next.js • JavaScript • TypeScript • HTML5 • CSS3 • Tailwind CSS • Bootstrap
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux" />
+</p>
 
 ### Backend
-Node.js • Express.js • REST APIs • JWT Authentication
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-### Databases
-MongoDB • MySQL • PostgreSQL
+### Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
+</p>
 
-### Design & Development
-Figma • Git • GitHub • VS Code • Postman
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,docker,linux,vercel,cloudflare" />
+</p>
 
-### Currently Learning
-Cybersecurity • Docker • Linux • Cloud Technologies
+### Cybersecurity (Learning)
+<p>
+  <img src="https://skillicons.dev/icons?i=kali,linux" />
+</p>
 
 ---
 
